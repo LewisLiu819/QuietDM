@@ -1,0 +1,14 @@
+# Build output
+build/
+dist/
+iOS/build/
+DerivedData/
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+
+# Your signing team (see iOS/Config.xcconfig)
+iOS/Local.xcconfig
+
+.DS_Store

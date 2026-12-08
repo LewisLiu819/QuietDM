@@ -1,0 +1,16 @@
+// Signing settings for building QuietDM onto your own iPhone.
+//
+// Put your Apple team ID in a file next to this one called Local.xcconfig
+// (it is git-ignored), for example:
+//
+//     DEVELOPMENT_TEAM = ABCDE12345
+//
+// Or just pick your team in Xcode under Signing & Capabilities.
+
+DEVELOPMENT_TEAM =
+
+// App IDs have to be unique across every Apple developer team, so the default
+// one includes your team ID.
+PRODUCT_BUNDLE_IDENTIFIER = io.github.quietdm$(DEVELOPMENT_TEAM)
+
+#include? "Local.xcconfig"
